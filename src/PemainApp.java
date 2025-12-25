@@ -3,24 +3,22 @@ import javax.swing.UIManager;
 
 import com.formdev.flatlaf.intellijthemes.FlatLightFlatIJTheme;
 
-import controller.MahasiswaController;
-import view.MahasiswaFrame;
+import controller.PemainController;
+import view.PemainFrame;
 
-public class EduCoreApp{
+public class PemainApp {
 
     public static void main(String[] args) {
         try {
             UIManager.setLookAndFeel(new FlatLightFlatIJTheme());
-        } catch (Exception ex) {
+        } catch (Exception e) {
             System.err.println("Gagal mengatur tema FlatLaf");
         }
 
         SwingUtilities.invokeLater(() -> {
-            MahasiswaFrame frame = new MahasiswaFrame();
-            new MahasiswaController(frame);
+            PemainFrame frame = new PemainFrame();
+            new PemainController(frame);
             frame.setVisible(true);
         });
     }
-
 }
-
